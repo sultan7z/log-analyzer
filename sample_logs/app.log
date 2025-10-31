@@ -1,0 +1,15 @@
+[2025-10-24 10:00:00] INFO: Application started
+[2025-10-24 10:00:15] INFO: Database connection established
+[2025-10-24 10:01:30] ERROR: Failed to connect to API endpoint
+[2025-10-24 10:02:45] WARNING: High memory usage detected
+[2025-10-24 10:03:00] INFO: User admin logged in
+[2025-10-24 10:04:15] ERROR: Database query timeout
+[2025-10-24 10:05:30] ERROR: Failed to connect to API endpoint
+[2025-10-24 10:06:45] WARNING: Disk space low
+[2025-10-24 10:07:00] INFO: Background task started
+[2025-10-24 10:08:15] ERROR: Database query timeout
+[2025-10-24 10:09:30] ERROR: Failed to connect to API endpoint
+[2025-10-24 10:10:45] WARNING: High CPU usage
+[2025-10-24 10:11:00] INFO: User admin logged out
+[2025-10-24 10:12:15] ERROR: Database query timeout
+[2025-10-24 10:13:30] INFO: Application shutdown
